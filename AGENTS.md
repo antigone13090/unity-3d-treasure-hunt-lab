@@ -1,0 +1,3 @@
+# Contribuer à l’île du trésor
+
+Le périmètre GitHub est antigone13090/unity-3d-treasure-hunt-lab. Conserver un site statique sans télémétrie, accessible en français, avec les chemins Vite sous /unity-3d-treasure-hunt-lab/. Préserver les imports du format JSON v1. Garder la grille, les réponses développées et les corrections enseignant hors dépôt, hors public et hors dist. Les scripts C# publics illustrent les composants de la scène de démonstration. Après modification Unity ou de ses exercices, reconstruire l’archive publique avec `zip -qr public/Unity-Treasure-Hunt.zip unity` après avoir retiré l’ancienne archive. Lancer lint, tests unitaires, build et Playwright avant publication. Mentionner les tests Unity effectués et la version de moteur employée.
